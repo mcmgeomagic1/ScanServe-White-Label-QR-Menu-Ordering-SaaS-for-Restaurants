@@ -12,7 +12,7 @@ if (!admin.apps.length) {
 
 const adminDb = admin.firestore();
 
-// 🔥 ADD THIS (VERY IMPORTANT)
+// 🔥 ADD THIS (VERY IMPORTANT!)
 adminDb.settings({
   preferRest: true,
 });
